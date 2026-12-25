@@ -5,8 +5,6 @@ name: Build UWP (Xbox sideload package)
 # the Device Portal (https://<xbox-ip>:11443) from any browser — no local Windows needed.
 
 on:
-  push:
-    branches: [ main, master ]
   workflow_dispatch:   # lets you run it manually from the Actions tab
 
 jobs:
